@@ -1098,7 +1098,7 @@ dependencies = [
 
 [[package]]
 name = "ghostnotes-installer"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "dirs 5.0.1",
  "mslnk",

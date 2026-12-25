@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.5
+- New icon.
+
 ## 1.0.4
 - Code split into smaller modules with clearer names. The app works the same as before.
 

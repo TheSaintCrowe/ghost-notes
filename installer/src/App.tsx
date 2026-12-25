@@ -53,7 +53,7 @@ interface UninstallResult {
 
 function Mark({ size = 18 }: { size?: number }) {
   return (
-    <img src="./studio-mark.svg" alt="" draggable={false} width={size} height={size} className="shrink-0" />
+    <img src="./ghost-notes.png" alt="" draggable={false} width={size} height={size} className="shrink-0" />
   );
 }
 

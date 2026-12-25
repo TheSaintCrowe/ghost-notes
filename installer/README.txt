@@ -1,4 +1,4 @@
-Ghost Notes 1.0.4 - Sticky notes that belong to an app
+Ghost Notes 1.0.5 - Sticky notes that belong to an app
 Works 100% offline. Runs in the background, next to the clock.
 
 Ctrl+Alt+N  note on the app in front
